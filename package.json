@@ -1,0 +1,44 @@
+{
+  "name": "oxlint-no-unguarded-path-decode",
+  "version": "0.1.0",
+  "description": "Oxlint plugin requiring try/catch around decodeURI and decodeURIComponent calls on URL pathname inputs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-unguarded-path-decode.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-unguarded-path-decode#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-unguarded-path-decode/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "url",
+    "pathname",
+    "decodeURIComponent",
+    "decodeURI",
+    "uri-error",
+    "security"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
